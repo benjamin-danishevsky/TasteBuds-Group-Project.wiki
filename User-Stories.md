@@ -112,3 +112,16 @@
     * I can click "Delete" to permanently delete an Event I have posted.
       * So that when I realize nobody will come to my event, I can get rid of it.
     * I can click a "Cancel RSVP" button to remove my RSVP for an event
+
+## Calendar (on group page)
+
+### Viewing events by calendar date
+
+* As a logged in _or_ logged out user, I can view the calendar on a group's page that shows all events for a selected Month, and can change the current month as well.
+
+## Search by location and group info (name, description)
+
+### Searching for events
+
+* As a logged in _or_ logged out user, I can search for upcoming events by its location or group info
+  * At the top of the page, I can use a search bar to search for events
