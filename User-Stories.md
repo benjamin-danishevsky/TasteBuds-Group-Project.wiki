@@ -71,3 +71,44 @@
   * When I'm on the `/groups/:id`, or `/users/:id/groups` pages:
     * I can click "Delete" to permanently delete a Group I have created.
       * So that when I realize nobody is interested in my group anymore I can get rid of it.
+
+## Events and RSVPs
+
+### Create Event
+
+* As a logged in user, I want to be able to post new events.
+  * When I'm on the `/new-event` page:
+    * I can write and submit a new Event to a group.
+      * So that I can meetup with my friends and new people for some good food.
+
+### Viewing Events & RSVP
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of available Events.
+  * When I'm on the `/events` page:
+    * I can view all upcoming events.
+      * So that I can join my friends for good food.
+
+* As a logged in _or_ logged out user, I want to be able to view a specific Event and its associated information.
+  * When I'm on the `/events/:id` page:
+    * I can view the content of the Event, as well as a list of attendees.
+      * So that I can join my friends for good food.
+
+* As a logged in user, I want to be able to RSVP to events that I'm interested in.
+  * When I'm on the `/events/:id` page:
+    * I can view the content of the Event, as well as a list of attendees and click a button to join the event.
+      * So that I can join my friends for good food.
+
+### Updating Events
+
+* As a logged in user, I want to be able to edit my Events by clicking an Edit button associated with the Event anywhere that Event appears.
+  * When I'm on the `/events/:id`, or `/users/:id/events` pages:
+    * I can click "Edit" to make permanent changes to Event I have posted.
+      * So that I can fix any errors I make in my Event.
+
+### Deleting Events & Un-joining an Event
+
+* As a logged in user, I want to be able to delete my Events by clicking a Delete button associated with the Event anywhere that Event appears and un-join an event that I can no longer attend.
+  * When I'm on the `/events/:id`, or `/users/:id/events` pages:
+    * I can click "Delete" to permanently delete an Event I have posted.
+      * So that when I realize nobody will come to my event, I can get rid of it.
+    * I can click a "Cancel RSVP" button to remove my RSVP for an event
