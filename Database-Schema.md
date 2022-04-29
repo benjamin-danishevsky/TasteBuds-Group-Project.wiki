@@ -15,6 +15,7 @@
 | Column Name  | Column Type | Constraints |
 | ------------- | ------------- | ------------- |
 | id | integer | primary key, not null |
+| name | string | not null |
 | description | string | not null |
 | background_img | string | not null |
 | location | string | not null |
