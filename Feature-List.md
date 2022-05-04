@@ -30,7 +30,7 @@ TasteBuds is a service used to organize online groups that host in-person events
 ## 5. Search by location and group info (name, description)
 
 
-* All users can can search for events by location(state/zip code), and can search by group info(name/description)
+* All users can can search for events by location, and can search by group info(name/description)
 
 ## 6. Bonus Features
 
