@@ -114,11 +114,11 @@
     * I can click a "Cancel RSVP" button to remove my RSVP for an event
       * So that I can let people know I can no longer attend the event.
 
-## Calendar (on group page)
+## Calendar
 
 ### Viewing events by calendar date
 
-* As a logged in _or_ logged out user, I can view the calendar on a group's page that shows all events for a selected Month, and can change the current month as well.
+* As a logged in user, I can view the calendar on my home page that shows all events that I am attending, and the events can be filtered by their dates.
   * So that I can plan my schedule to include those events with my friends.
 
 ## Search by location and group info (name, description)
